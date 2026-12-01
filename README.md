@@ -1,16 +1,84 @@
-# React + Vite
+# 🌍 World Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+World Explorer is a responsive web application that allows users to explore countries around the world using a public API.
 
-Currently, two official plugins are available:
+Users can discover country information, including flags, capitals, regions, and populations, and quickly find countries using the search feature.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Live API Data:** Fetches country information from the Countries.dev public API.
+- **Country Cards:** Displays country names, flags, capitals, regions, and populations.
+- **Search Functionality:** Search for countries by name.
+- **Loading State:** Displays a loading message while data is being fetched.
+- **Error Handling:** Shows a friendly error message if the API request fails.
+- **Retry Option:** Allows users to retry a failed API request.
+- **Responsive Design:** Adapts to desktop, tablet, and mobile screens.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- CSS3
+- Vite
+- Fetch API
+- Countries.dev API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have Node.js and npm installed.
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/31-darkghost/World-Explorer.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd World-Explorer
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🌐 API
+
+This project uses the [Countries.dev API](https://countries.dev/countries) to retrieve country information.
+
+## 📁 Project Structure
+
+```text
+world-explorer/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── CountryCard.jsx
+│   │   └── CountryList.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## 🎯 Project Objective
+
+The objective of this project is to practice working with public APIs in React, handling asynchronous data fetching, managing loading and error states, and
